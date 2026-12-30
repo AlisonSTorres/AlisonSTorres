@@ -9,7 +9,7 @@ Estoy construyendo un portafolio orientado a dos áreas complementarias:
 
 ## Proyecto principal
 
-### Agenda de reservas
+### [Agenda de reservas](https://github.com/AlisonSTorres/agenda-reservas)
 
 Una API para pequeños negocios que necesitan administrar servicios, horarios y reservas sin cruces.
 
